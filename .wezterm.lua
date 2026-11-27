@@ -3,6 +3,7 @@ local act = wezterm.action
 local config = wezterm.config_builder()
 
 config.color_scheme = 'Afterglow'
+config.font_size = 10
 
 -- Set leader key to Ctrl + Shift + Space (or Ctrl + a, Alt + a, etc.)
 config.leader = {
