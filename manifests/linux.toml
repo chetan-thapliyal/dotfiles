@@ -1,0 +1,4 @@
+# Symlinks for bin/install.py: "<path in repo>" = "<target on host>"
+[links]
+".wezterm.lua" = "~/.wezterm.lua"
+"helix"        = "~/.config/helix"
