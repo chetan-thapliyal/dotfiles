@@ -1,2 +1,19 @@
 [editor]
+# Show open buffers (only if more than one)
 bufferline = "multiple"
+
+# Highlight all lines with cursor (not only the current one)
+cursorline = true
+
+# Use relative line number
+line-number = "relative"
+
+# Show ruler at line length
+rulers = [120]
+
+true-color = true
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
