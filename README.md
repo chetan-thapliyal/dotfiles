@@ -5,9 +5,16 @@ Config for wezterm and helix, symlinked into place by `bin/install.py`.
 ## Requirements
 
 - Linux or macOS (Windows is not supported)
-- Python >= 3.11
+- [uv](https://docs.astral.sh/uv/), which provides Python >= 3.13 on first run.
+  Without uv, run `python3 bin/install.py` with Python >= 3.11.
 
 ## Usage
+
+Run from the repo root, either directly (the shebang calls uv) or via `uv run`:
+
+```sh
+uv run bin/install.py --dry-run   # same as: bin/install.py --dry-run
+```
 
 ```sh
 bin/install.py              # create symlinks

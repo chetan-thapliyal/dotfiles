@@ -1,9 +1,13 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.13"
+# ///
 """Symlink dotfiles into place as listed in ``manifests/<os>.toml``.
 
 Usage: bin/install.py [--dry-run] [--uninstall] [--yes] [--manifest PATH]
 
-Existing targets are never overwritten. Linux and macOS only; Python >= 3.11.
+Existing targets are never overwritten. Linux and macOS only. Run via uv, which
+provides Python >= 3.13; plain ``python3`` >= 3.11 also works.
 """
 
 import argparse
